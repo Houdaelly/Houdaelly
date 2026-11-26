@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there! 👋 I'm Nourelhouda Kherbachi
 
-<!--
-**Houdaelly/Houdaelly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Master's Student in Artificial Intelligence
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Master's student specializing in Artificial Intelligence.
+- Interested in Machine Learning, Deep Learning, and Data Science.
+- Background in Computer Science, Algorithms, Databases, and Software Development.
+- Passionate about developing practical AI solutions and exploring intelligent technologies.
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Python
+- JavaScript
+- SQL
+
+**Data Science & Machine Learning**
+- Pandas
+- NumPy
+- Scikit-learn
+- TensorFlow
+
+**Development & Tools**
+- React Native
+- Git & GitHub
+
+
+## 🌱 Currently Learning
+
+- Machine Learning
+- Deep Learning
+- Advanced Data Analysis
+
+## 🤝 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/nourelhouda-kherbachi-526760352/)
+- [GitHub](https://github.com/Houdaelly)
+- Email: kherbachihouda@gmail.com
